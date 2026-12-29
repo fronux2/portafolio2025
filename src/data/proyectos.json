@@ -35,14 +35,14 @@
     }
   },
   {
-    "title": "Web minimalista para artistas y freelancers",
-    "image": "/images/web-tattos.webp",
-    "description": "Portafolio online elegante para mostrar trabajos y atraer clientes, listo en días.",
+    "title": "Catálogo online para ferretería",
+    "image": "/images/latuerca.webp",
+    "description": "Catálogo digital con 200 productos, búsqueda instantánea, filtros por rubro y ofertas, y fichas gestionadas desde Sanity.",
     "category": "Full Stack",
-    "tags": ["Next.js", "Tailwind", "Vercel"],
+    "tags": ["Astro", "Sanity", "Netlify"],
     "links": {
-      "github": "https://github.com/fronux2/web-tattoos",
-      "website": "https://tintapura.netlify.app/"
+      "github": "https://github.com/fronux2/latuerca-digital",
+      "website": "https://latuercadigital.netlify.app/"
     }
   },
   {
